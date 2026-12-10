@@ -130,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2196-create-binary-tree-from-descriptions](https://github.com/Suyash-coder-12/problem-of-the-day/tree/master/2196-create-binary-tree-from-descriptions) |
 | [2256-minimum-average-difference](https://github.com/Suyash-coder-12/problem-of-the-day/tree/master/2256-minimum-average-difference) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Suyash-coder-12/problem-of-the-day/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
+| [2295-replace-elements-in-an-array](https://github.com/Suyash-coder-12/problem-of-the-day/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Suyash-coder-12/problem-of-the-day/tree/master/2301-match-substring-after-replacement) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Suyash-coder-12/problem-of-the-day/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2747-count-zero-request-servers](https://github.com/Suyash-coder-12/problem-of-the-day/tree/master/2747-count-zero-request-servers) |
@@ -215,6 +216,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/Suyash-coder-12/problem-of-the-day/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Suyash-coder-12/problem-of-the-day/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2196-create-binary-tree-from-descriptions](https://github.com/Suyash-coder-12/problem-of-the-day/tree/master/2196-create-binary-tree-from-descriptions) |
+| [2295-replace-elements-in-an-array](https://github.com/Suyash-coder-12/problem-of-the-day/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Suyash-coder-12/problem-of-the-day/tree/master/2301-match-substring-after-replacement) |
 | [2747-count-zero-request-servers](https://github.com/Suyash-coder-12/problem-of-the-day/tree/master/2747-count-zero-request-servers) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Suyash-coder-12/problem-of-the-day/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -434,6 +436,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/Suyash-coder-12/problem-of-the-day/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [2069-walking-robot-simulation-ii](https://github.com/Suyash-coder-12/problem-of-the-day/tree/master/2069-walking-robot-simulation-ii) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Suyash-coder-12/problem-of-the-day/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2295-replace-elements-in-an-array](https://github.com/Suyash-coder-12/problem-of-the-day/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/Suyash-coder-12/problem-of-the-day/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/Suyash-coder-12/problem-of-the-day/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Suyash-coder-12/problem-of-the-day/tree/master/3561-resulting-string-after-adjacent-removals) |
