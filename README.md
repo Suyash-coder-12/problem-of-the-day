@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Suyash-coder-12/problem-of-the-day/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Suyash-coder-12/problem-of-the-day/tree/master/3884-first-matching-character-from-both-ends) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Suyash-coder-12/problem-of-the-day/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
+| [3983-subsequence-after-one-replacement](https://github.com/Suyash-coder-12/problem-of-the-day/tree/master/3983-subsequence-after-one-replacement) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -182,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Suyash-coder-12/problem-of-the-day/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3722-lexicographically-smallest-string-after-reverse](https://github.com/Suyash-coder-12/problem-of-the-day/tree/master/3722-lexicographically-smallest-string-after-reverse) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Suyash-coder-12/problem-of-the-day/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/Suyash-coder-12/problem-of-the-day/tree/master/3983-subsequence-after-one-replacement) |
 ## Greedy
 |  |
 | ------- |
